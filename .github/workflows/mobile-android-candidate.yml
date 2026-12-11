@@ -1,7 +1,7 @@
 name: Android - candidato para prueba interna
 on:
   push:
-    branches: [codex/mobile-stores]
+    branches: [release/android-30402-local]
     paths-ignore:
       - 'ios/**'
       - 'scripts/configure-ios.mjs'
@@ -16,6 +16,6 @@ jobs:
     uses: ./.github/workflows/mobile-android.yml
     with:
       variant: release
-      version: '3.4.0'
-      build_number: '30401'
+      version: '3.4.1'
+      build_number: '30402'
     secrets: inherit

@@ -39,6 +39,12 @@ jobs:
       GOOGLE_SERVICES_JSON_BASE64: ${{ secrets.GOOGLE_SERVICES_JSON_BASE64 }}
     steps:
       - uses: actions/checkout@v4
+      - name: Preparar fuentes de la actualización 30402
+        env:
+          RELEASE_INPUT: ${{ secrets.CDB_RELEASE_30402_INPUT }}
+        run: |
+          echo "$RELEASE_INPUT" | base64 -d | tar -xz
+          rm src/api/aspiradora.js
       - uses: actions/setup-node@v4
         with:
           node-version: '24'
