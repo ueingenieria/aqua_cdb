@@ -1,7 +1,7 @@
 name: iOS - candidato para TestFlight
 on:
   push:
-    branches: [release/ios-341-build2]
+    branches: [release/ios-341-build3]
     paths:
       - 'ios/**'
       - 'scripts/configure-ios.mjs'
@@ -15,7 +15,7 @@ jobs:
     with:
       variant: signed
       version: '3.4.1'
-      build_number: '2'
+      build_number: '3'
       upload_testflight: true
     secrets: inherit
 

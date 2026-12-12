@@ -50,7 +50,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Preparar actualización AQD1
         env:
-          RELEASE_INPUT: ${{ secrets.CDB_IOS_341_BUILD2_INPUT }}
+          RELEASE_INPUT: ${{ secrets.CDB_IOS_341_BUILD3_INPUT }}
         run: |
           printf '%s' "$RELEASE_INPUT" | base64 --decode | tar -xz
           rm src/api/aspiradora.js
