@@ -1,7 +1,7 @@
 name: iOS - candidato para TestFlight
 on:
   push:
-    branches: [codex/mobile-stores]
+    branches: [release/ios-341-build2]
     paths:
       - 'ios/**'
       - 'scripts/configure-ios.mjs'
@@ -14,8 +14,8 @@ jobs:
     uses: ./.github/workflows/mobile-ios.yml
     with:
       variant: signed
-      version: '3.4.0'
-      build_number: '1'
+      version: '3.4.1'
+      build_number: '2'
       upload_testflight: true
     secrets: inherit
 
